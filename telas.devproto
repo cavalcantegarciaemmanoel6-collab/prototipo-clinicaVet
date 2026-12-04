@@ -1,0 +1,61 @@
+{
+	"version": 1,
+	"nodes": [
+		{
+			"id": "vayh2c5",
+			"type": "frame",
+			"name": "Tela 2 (Desktop)",
+			"preset": "desktop",
+			"x": 6,
+			"y": -42,
+			"w": 1440,
+			"h": 900,
+			"fill": "#FFFFFF",
+			"radius": 0,
+			"opacity": 1,
+			"visible": true,
+			"locked": false,
+			"clip": true,
+			"children": [
+				{
+					"id": "bdaye6p",
+					"type": "image",
+					"name": "1ada2e47-27eb-407b-86c5-257120742c39.jpg",
+					"src": "imagens/1ada2e47-27eb-407b-86c5-257120742c39.jpg",
+					"fit": "cover",
+					"x": 7,
+					"y": -43,
+					"w": 1439,
+					"h": 901,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				}
+			],
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
+			"filters": {}
+		}
+	]
+}
