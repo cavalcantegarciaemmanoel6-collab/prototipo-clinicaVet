@@ -4,12 +4,12 @@
 		{
 			"id": "vayh2c5",
 			"type": "frame",
-			"name": "Tela 2 (Desktop)",
-			"preset": "desktop",
-			"x": 6,
-			"y": -42,
+			"name": "LandingPage",
+			"preset": "custom",
+			"x": -965,
+			"y": -325,
 			"w": 1440,
-			"h": 900,
+			"h": 2560,
 			"fill": "#FFFFFF",
 			"radius": 0,
 			"opacity": 1,
@@ -18,15 +18,15 @@
 			"clip": true,
 			"children": [
 				{
-					"id": "bdaye6p",
+					"id": "vwld3ot",
 					"type": "image",
-					"name": "1ada2e47-27eb-407b-86c5-257120742c39.jpg",
-					"src": "imagens/1ada2e47-27eb-407b-86c5-257120742c39.jpg",
+					"name": "banner",
+					"src": "imagens/2f680f60-4e78-447c-bc80-577e07fc2278.jpg",
 					"fit": "cover",
-					"x": 7,
-					"y": -43,
-					"w": 1439,
-					"h": 901,
+					"x": -978,
+					"y": -188,
+					"w": 1455,
+					"h": 828,
 					"radius": 0,
 					"opacity": 1,
 					"rotation": 0,
@@ -39,6 +39,1267 @@
 						"color": "#0D99FF",
 						"offset": 0
 					},
+					"filters": {}
+				},
+				{
+					"id": "4r2zix0",
+					"type": "rect",
+					"name": "Header",
+					"x": -971,
+					"y": -326,
+					"w": 1452,
+					"h": 137,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-4r2zix0",
+							"type": "solid",
+							"color": {
+								"var": "l45ob7n"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "jbrsz1g",
+					"type": "image",
+					"name": "logo",
+					"src": "imagens/ca97debd-adc6-4fa4-b933-4bf5d6f93a82.png",
+					"fit": "cover",
+					"x": -928,
+					"y": -303,
+					"w": 114,
+					"h": 90,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "vpmj14g",
+					"type": "text",
+					"name": "Titulo header",
+					"text": "VetCare",
+					"x": -809,
+					"y": -286,
+					"w": 274,
+					"h": 72,
+					"fontSize": 48,
+					"fontWeight": 800,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "jvkpe82"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": -3,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [
+						{
+							"x": 0,
+							"y": 2,
+							"blur": 4,
+							"color": "#00000059"
+						}
+					],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "t5rcfhv",
+					"type": "text",
+					"name": "subtitulo banner",
+					"text": "Cuidando de quem você ama!",
+					"x": -899,
+					"y": 107,
+					"w": 415,
+					"h": 127,
+					"fontSize": 38,
+					"fontWeight": 800,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "jvkpe82"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": -3,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "kzlvfin",
+					"type": "text",
+					"name": "subtitulo banner (cópia)",
+					"text": "Tecnologia e cuidado caminhando juntos pelo bem-estar do seu pet!",
+					"x": -709,
+					"y": 2082,
+					"w": 683,
+					"h": 127,
+					"fontSize": 38,
+					"fontWeight": 800,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "zmh74so"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": -3,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "ujer15d",
+					"type": "text",
+					"name": "texto banner",
+					"text": "Sistema de gestão veterinária para organizar atendimentos, tutores e pets de forma simples e segura.",
+					"x": -898,
+					"y": 270,
+					"w": 527,
+					"h": 126,
+					"fontSize": 29,
+					"fontWeight": 500,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "jvkpe82"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": -1,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "n9rtc6r",
+					"type": "text",
+					"name": "texto banner (cópia)",
+					"text": "A VetCare é um sistema de gestão veterinária desenvolvido para facilitar a rotina de clínicas e profissionais da área. Nossa plataforma reúne em um só lugar o gerenciamento de tutores, pets e agendamentos, tornando a organização dos atendimentos mais simples, prática e eficiente.\n\nNosso objetivo é otimizar o dia a dia das clínicas veterinárias, proporcionando mais agilidade nos processos e permitindo que os profissionais dediquem mais atenção ao que realmente importa: o bem-estar e o cuidado com animais.",
+					"x": -471,
+					"y": 770,
+					"w": 870,
+					"h": 388,
+					"fontSize": 29,
+					"fontWeight": 500,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "l45ob7n"
+					},
+					"align": "justify",
+					"lineHeight": 1.25,
+					"letterSpacing": -1,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "jy7imb9",
+					"type": "text",
+					"name": "texto banner (cópia) (cópia)",
+					"text": "Segurança dos Dados!",
+					"x": -692,
+					"y": 1512,
+					"w": 870,
+					"h": 46,
+					"fontSize": 36,
+					"fontWeight": 700,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "jvkpe82"
+					},
+					"align": "justify",
+					"lineHeight": 1.25,
+					"letterSpacing": -1,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "5xkc3qz",
+					"type": "text",
+					"name": "texto banner (cópia) (cópia) (cópia)",
+					"text": "Agendamentos Organizados!\n",
+					"x": -687,
+					"y": 1634,
+					"w": 870,
+					"h": 46,
+					"fontSize": 36,
+					"fontWeight": 700,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "jvkpe82"
+					},
+					"align": "justify",
+					"lineHeight": 1.25,
+					"letterSpacing": -1,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "ku05qq3",
+					"type": "text",
+					"name": "texto banner (cópia) (cópia) (cópia) (cópia)",
+					"text": "Mais cuidado para o seu pet.",
+					"x": -688,
+					"y": 1758,
+					"w": 870,
+					"h": 46,
+					"fontSize": 36,
+					"fontWeight": 700,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "jvkpe82"
+					},
+					"align": "justify",
+					"lineHeight": 1.25,
+					"letterSpacing": -1,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "vxgjv12",
+					"type": "text",
+					"name": "sobre Header",
+					"text": "Sobre",
+					"x": -371,
+					"y": -275,
+					"w": 106,
+					"h": 39,
+					"fontSize": 29,
+					"fontWeight": 600,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "jvkpe82"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": -1,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "nm3yu03",
+					"type": "text",
+					"name": "sobre Header (cópia)",
+					"text": "SOBRE",
+					"x": -931,
+					"y": 659,
+					"w": 106,
+					"h": 39,
+					"fontSize": 29,
+					"fontWeight": 600,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "1chifne"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": -1,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "u5pggps",
+					"type": "text",
+					"name": "sobre Header (cópia) (cópia)",
+					"text": "B E N E F Í C I O S",
+					"x": -922,
+					"y": 1357,
+					"w": 789,
+					"h": 87,
+					"fontSize": 64,
+					"fontWeight": 900,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "ijyufzy"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": -1,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false,
+					"overline": true,
+					"decorationColor": "#B6CDC4"
+				},
+				{
+					"id": "p7hjqoc",
+					"type": "text",
+					"name": "Beneficios header",
+					"text": "Benefícios",
+					"x": -223,
+					"y": -274,
+					"w": 160,
+					"h": 39,
+					"fontSize": 29,
+					"fontWeight": 600,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "jvkpe82"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": -1,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "hq5e9g7",
+					"type": "text",
+					"name": "contato header",
+					"text": "Contato",
+					"x": -19,
+					"y": -274,
+					"w": 128,
+					"h": 39,
+					"fontSize": 29,
+					"fontWeight": 600,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "jvkpe82"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": -1,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "ndpzbq8",
+					"type": "text",
+					"name": "Texto botão 1",
+					"text": "Acessar Sistema",
+					"x": 166,
+					"y": -278,
+					"w": 245,
+					"h": 39,
+					"fontSize": 29,
+					"fontWeight": 600,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "l45ob7n"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": -1,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "ew05jhg",
+					"type": "text",
+					"name": "texto Botão 2",
+					"text": "Entrar no Sistema! ",
+					"x": -884,
+					"y": 437,
+					"w": 276,
+					"h": 46,
+					"fontSize": 29,
+					"fontWeight": 600,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "l45ob7n"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": {
+							"var": "l45ob7n"
+						},
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "d22eksb",
+					"type": "text",
+					"name": "Titulo Banner",
+					"text": "VetCare",
+					"x": -908,
+					"y": -27,
+					"w": 654,
+					"h": 179,
+					"fontSize": 114,
+					"fontWeight": 800,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "jvkpe82"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": -3,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [
+						{
+							"x": 0,
+							"y": 2,
+							"blur": 4,
+							"color": "#00000059"
+						}
+					],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "vg6chij",
+					"type": "rect",
+					"name": "Botão A. Sistema",
+					"x": -911,
+					"y": 412,
+					"w": 336,
+					"h": 88,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 41,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-vg6chij",
+							"type": "solid",
+							"color": {
+								"var": "9n4knke"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "l3lrwit",
+					"type": "rect",
+					"name": "Botão E. Sisitema",
+					"x": 149,
+					"y": -291,
+					"w": 277,
+					"h": 64,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 41,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-vg6chij",
+							"type": "solid",
+							"color": {
+								"var": "9n4knke"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "32gsxy0",
+					"type": "rect",
+					"name": "Retângulo 4",
+					"x": -511,
+					"y": 720,
+					"w": 950,
+					"h": 490,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-32gsxy0",
+							"type": "solid",
+							"color": {
+								"var": "5581kbw"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "iitjvtl",
+					"type": "rect",
+					"name": "Retângulo 4 (cópia)",
+					"x": -173,
+					"y": 1429,
+					"w": 950,
+					"h": 146,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-32gsxy0",
+							"type": "solid",
+							"color": {
+								"var": "5581kbw"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "5f7hhic",
+					"type": "image",
+					"name": "shutterstock_1479238910.jpg",
+					"src": "imagens/shutterstock_1479238910.jpg",
+					"fit": "cover",
+					"x": -941,
+					"y": 724,
+					"w": 400,
+					"h": 267,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "ez9869s",
+					"type": "ellipse",
+					"name": "Elipse 1",
+					"x": -1000,
+					"y": 1078,
+					"w": 100,
+					"h": 100,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D10A0A",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-ez9869s",
+							"type": "solid",
+							"color": {
+								"var": "ijyufzy"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "bq15qh8",
+					"type": "ellipse",
+					"name": "Elipse 1 (cópia)",
+					"x": -774,
+					"y": 1036,
+					"w": 100,
+					"h": 100,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D10A0A",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-bq15qh8",
+							"type": "solid",
+							"color": {
+								"var": "9n4knke"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "ce76lek",
+					"type": "ellipse",
+					"name": "Elipse 1 (cópia)",
+					"x": -865,
+					"y": 1169,
+					"w": 100,
+					"h": 100,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D10A0A",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-ce76lek",
+							"type": "solid",
+							"color": {
+								"var": "1chifne"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "howrvsb",
+					"type": "ellipse",
+					"name": "Elipse 1 (cópia)",
+					"x": -901,
+					"y": 956,
+					"w": 100,
+					"h": 100,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D10A0A",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-howrvsb",
+							"type": "solid",
+							"color": {
+								"var": "srelmea"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "egjev0h",
+					"type": "image",
+					"name": "e4639c62-c483-4a7f-a63d-f8f9a0c52422.png",
+					"src": "imagens/e4639c62-c483-4a7f-a63d-f8f9a0c52422.png",
+					"fit": "cover",
+					"x": -947,
+					"y": 1466,
+					"w": 267,
+					"h": 400,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "r9z8byb",
+					"type": "rect",
+					"name": "Retângulo 4 (cópia) (cópia)",
+					"x": 134,
+					"y": 1597,
+					"w": 524,
+					"h": 146,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-32gsxy0",
+							"type": "solid",
+							"color": {
+								"var": "9n4knke"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "d90ac4u",
+					"type": "rect",
+					"name": "Retângulo 4 (cópia) (cópia) (cópia)",
+					"x": -755,
+					"y": 2017,
+					"w": 1234,
+					"h": 230,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-32gsxy0",
+							"type": "solid",
+							"color": {
+								"var": "9n4knke"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "1gf5m10",
+					"type": "image",
+					"name": "logo (cópia)",
+					"src": "imagens/ca97debd-adc6-4fa4-b933-4bf5d6f93a82.png",
+					"fit": "cover",
+					"x": -919,
+					"y": 2074,
+					"w": 114,
+					"h": 90,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "7fcq3xu",
+					"type": "text",
+					"name": "texto banner (cópia) (cópia)",
+					"text": "contato@vetcare.com.br\n(17) 99999-8888\nSanta Cruz - SP",
+					"x": 94,
+					"y": 2051,
+					"w": 399,
+					"h": 154,
+					"fontSize": 29,
+					"fontWeight": 500,
+					"fontFamily": "Montserrat",
+					"color": {
+						"var": "l45ob7n"
+					},
+					"align": "justify",
+					"lineHeight": 1.6,
+					"letterSpacing": -1,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"underline": false
+				},
+				{
+					"id": "1s8d0gm",
+					"type": "line",
+					"name": "Linha 1",
+					"x": -2,
+					"y": 2068,
+					"w": -4,
+					"h": 124,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"stroke": {
+						"var": "zmh74so"
+					},
+					"strokeWidth": 2,
 					"filters": {}
 				}
 			],
@@ -57,5 +1318,50 @@
 			},
 			"filters": {}
 		}
-	]
+	],
+	"variables": {
+		"colors": [
+			{
+				"id": "5581kbw",
+				"name": "Verde escuro",
+				"value": "#114d35"
+			},
+			{
+				"id": "9n4knke",
+				"name": "Verde Principal",
+				"value": "#0a6640"
+			},
+			{
+				"id": "1chifne",
+				"name": "Verde Secundário",
+				"value": "#1f7650"
+			},
+			{
+				"id": "ijyufzy",
+				"name": "Verde suave",
+				"value": "#9ec0b2"
+			},
+			{
+				"id": "srelmea",
+				"name": "Verde Claro",
+				"value": "#d3e1dd"
+			},
+			{
+				"id": "l45ob7n",
+				"name": "Branco Gelo",
+				"value": "#ffffff"
+			},
+			{
+				"id": "zmh74so",
+				"name": "Cinza Azulado",
+				"value": "#ebeef5"
+			},
+			{
+				"id": "jvkpe82",
+				"name": "Preto",
+				"value": "#121516"
+			}
+		],
+		"numbers": []
+	}
 }
